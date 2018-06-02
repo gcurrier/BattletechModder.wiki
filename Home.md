@@ -17,11 +17,8 @@ Current version is 0.2.1a
 _The current build (0.2a) is for preliminary GUI evaluation. It's just a template GUI - a preliminary design and is subject to change._
 
 ## Installation
-Installer is located under:
 
-_build -> deploy -> bundles -> BattletechModder-x.x.x.exe_
-
-For those of you feeling more hands-on, the jar file is also included: 
+### For those of you feeling hands-on, the jar file is also included: 
  
 _build -> dist -> BattletechModder.jar_. 
 
@@ -33,6 +30,14 @@ Open a command prompt or Powershell window and...
 ```
 java -jar BattletechModder.jar
 ```
+
+### Otherwise, to install the .exe:
+
+[Click Here](https://www.dropbox.com/s/ax4bxpwkc5282ej/BattletechModder-0.2.1a.exe?dl=0) to download from DropBox
+
+_The application is not signed with a certificate, so you may have to allow your anti-virus to run it._
+
+_Also, there are no pop ups or spyware here (I'm really not interested in anyone else's computer information flotsam, nor do I feel the need to get some advertising money. In any case, as with everything else you download, **use at you own risk**._
 
 ### Install Location
 The app installs to (on windows) _C:\Users\userName\AppData\Local\BattletechModder_. There, you will find the BattletechModder.exe file, for which a shortcut may be made and placed on the desktop.
