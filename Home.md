@@ -7,7 +7,7 @@ Current version is 0.2.1a
 
 ## Changelog
 |Commit Date|Details|
-|:----------|:----------|
+|:---------------|:----------|
 |**2018.06.01 23:30**|Updated Menubar to add functionality to menu items|
 ||Updated Tabs to add labels (temporary - code testing only)|
 ||Added imagery for installer, app window titlebar and shortcut icon|
