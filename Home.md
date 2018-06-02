@@ -14,8 +14,13 @@ _The current build (0.2a) is for preliminary GUI evaluation. It's just a templat
 ## Installation
 Installer is located under:
 _build -> deploy -> bundles -> BattletechModder-x.x.x.exe_
-For those of you feeling more hands-on, the jar file is also included:  
-_...build -> dist -> BattletechModder.jar_. /You will need java version 1.8.0_172 installed to run it). 
+
+For those of you feeling more hands-on, the jar file is also included: 
+ 
+_build -> dist -> BattletechModder.jar_. 
+
+(You will need java version 1.8.0_172 installed to run it). 
+
 Open a command prompt or Powershell window and...
 ```
 java -jar BattletechModder.jar
