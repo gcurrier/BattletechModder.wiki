@@ -8,11 +8,11 @@ Current version is 0.2.1a
 ## Changelog
 |Commit Date|Details|
 |:----------|:----------|
-|**2018.06.01**|Updated Menubar to add functionality to menu items|
+|**2018.06.01 23:30**|Updated Menubar to add functionality to menu items|
 ||Updated Tabs to add labels (temporary - code testing only)|
 ||Added imagery for installer, app window titlebar and shortcut icon|
 ||Rebuilt and pushed changes (version 0.2a - "a" is for Alpha, e.g dev testing)|
-|**2018.06.01**|Added display of selected directory and associated sub-folder|
+|**2018.06.02 23:39**|Added display of selected directory and associated sub-folder|
 
 _The current build (0.2a) is for preliminary GUI evaluation. It's just a template GUI - a preliminary design and is subject to change._
 
