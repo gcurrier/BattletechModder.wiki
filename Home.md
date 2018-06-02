@@ -37,7 +37,9 @@ java -jar BattletechModder.jar
 
 _The application is not signed with a certificate, so you may have to allow your anti-virus to run it._
 
-_Also, there are no pop ups or spyware here (I'm really not interested in anyone else's computer information flotsam, nor do I feel the need to get some advertising money. In any case, as with everything else you download, **use at you own risk**._
+_Also, there are no pop ups or spyware here (I'm really not interested in anyone else's computer information flotsam, nor am I interested in doing someone esle's advertising for them. 
+
+In any case, as with everything else you download, **use at you own risk**._
 
 ### Install Location
 The app installs to (on windows) _C:\Users\userName\AppData\Local\BattletechModder_. There, you will find the BattletechModder.exe file, for which a shortcut may be made and placed on the desktop.
