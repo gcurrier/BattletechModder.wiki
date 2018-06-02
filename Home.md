@@ -24,6 +24,8 @@ For those of you feeling more hands-on, the jar file is also included:
  
 _build -> dist -> BattletechModder.jar_. 
 
+![Execute Jar Example](https://github.com/gcurrier/BattletechModder/blob/master/blob/master/resources/runJarfile.PNG)
+
 (You will need java version 1.8.0_172 installed to run it). 
 
 Open a command prompt or Powershell window and...
@@ -33,3 +35,5 @@ java -jar BattletechModder.jar
 
 ### Install Location
 The app installs to (on windows) _C:\Users\userName\AppData\Local\BattletechModder_. There, you will find the BattletechModder.exe file, for which a shortcut may be made and placed on the desktop.
+
+![Run .exe Example](https://github.com/gcurrier/BattletechModder/blob/master/blob/master/resources/pathToExecutable.PNG)
