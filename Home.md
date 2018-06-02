@@ -20,8 +20,8 @@ _The current build (0.2a) is for preliminary GUI evaluation. It's just a templat
 
 ### For those of you feeling hands-on, the jar file is also included: 
  
-- [Click Here](https://github.com/gcurrier/BattletechModder/raw/dev/build/dist/BattletechModder.jar) _to download the "nightly" build with newest additions (generally the latest build after I get tired of working on it for the day)_
-- [Click Here](https://github.com/gcurrier/BattletechModder/raw/dev/build/dist/BattletechModder.jar) _to download the last, most stable build (weekly, at the latest)for release and user testing/criticism_
+- [Click Here](https://github.com/gcurrier/BattletechModder/raw/dev/build/dist/BattletechModder.jar) _to download the "nightly" build with newest additions (generally the latest build after I get tired of working on it for the day)_.
+- [Click Here](https://github.com/gcurrier/BattletechModder/raw/dev/build/dist/BattletechModder.jar) _to download the last, most stable build for release and user testing/criticism (weekly, at the latest)_.
 
 ![Execute Jar Example](https://github.com/gcurrier/BattletechModder/blob/master/blob/master/resources/runJarfile.PNG)
 
