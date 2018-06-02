@@ -42,6 +42,6 @@ _Also, there are no pop ups or spyware here (I'm really not interested in anyone
 _In either case, as with everything else you download, **use at your own risk** - I am not responsible for you not taking the proper precautions or not making backups of files you decide to change BEFORE you change them._
 
 ### Install Location
-The app installs to (on windows) _C:\Users\userName\AppData\Local\BattletechModder_. There, you will find the BattletechModder.exe file, for which a shortcut may be made and placed on the desktop.
+The app installs (on windows) to _C:\Users\userName\AppData\Local\BattletechModder_. There, you will find the BattletechModder.exe file, for which a shortcut may be made and placed on the desktop.
 
 ![Run .exe Example](https://github.com/gcurrier/BattletechModder/blob/master/blob/master/resources/pathToExecutable.PNG)
