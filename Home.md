@@ -13,6 +13,7 @@ Current version is 0.2.1a
 ||Added imagery for installer, app window titlebar and shortcut icon|
 ||Rebuilt and pushed changes (version 0.2a - "a" is for Alpha, e.g dev testing)|
 |**2018.06.02 23:39**|Added display of selected directory and associated sub-folder|
+||Updated [README](https://github.com/gcurrier/BattletechModder/blob/master/README.md)|
 
 _The current build (0.2a) is for preliminary GUI evaluation. It's just a template GUI - a preliminary design and is subject to change._
 
