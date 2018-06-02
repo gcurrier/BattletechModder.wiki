@@ -1,4 +1,6 @@
-# Welcome to the BattletechModder wiki!
+![BattletechModder Mercs Logo](https://github.com/gcurrier/BattletechModder/blob/master/resources/Battletech-Mercs-Logo.png)
+
+# BattletechModder wiki!
 
 ## Summary 
 Current version is 0.2a
