@@ -1,6 +1,6 @@
 # Welcome to the BattletechModder wiki!
 
-## Summary: 
+## Summary 
 Current version is 0.2a
 
 ## Changelog
@@ -15,7 +15,7 @@ _The current build (0.2a) is for preliminary GUI evaluation. It's just a templat
 
 ## Installation
 Installer is located under:
-# ## ### # 
+
 _build -> deploy -> bundles -> BattletechModder-x.x.x.exe_
 
 For those of you feeling more hands-on, the jar file is also included: 
