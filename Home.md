@@ -15,7 +15,7 @@ Current version is 0.2.1a
 |**2018.06.02 23:39**|Added display of selected directory and associated sub-folder|
 ||Updated [README](https://github.com/gcurrier/BattletechModder/blob/master/README.md)|
 
-_The current build (0.2a) is for preliminary GUI evaluation. It's just a template GUI - a preliminary design and is subject to change._
+_The current build (0.2.1a) is for preliminary GUI evaluation. It's just a template GUI - a preliminary design and is subject to change._
 
 ## Installation
 
@@ -39,7 +39,7 @@ java -jar BattletechModder.jar
 
 _The application is not signed with a certificate, so you may have to allow your anti-virus to run it._
 
-_Also, there are no pop ups or spyware here (I'm really not interested in anyone else's computer information flotsam, nor am I interested in doing someone esle's advertising for them._
+_Also, there are no pop ups or spyware here (I'm really not interested in anyone else's computer information flotsam, nor am I interested in doing someone esle's advertising for them)._
 
 _In either case, as with everything else you download, **use at your own risk** - I am not responsible for you not taking the proper precautions or not making backups of files you decide to change BEFORE you change them._
 
