@@ -39,7 +39,7 @@ java -jar BattletechModder.jar
 
 _The application is not signed with a certificate, so you may have to allow your anti-virus to run it._
 
-_Also, there are no pop ups or spyware here (I'm really not interested in anyone else's computer information flotsam, nor am I interested in doing someone esle's advertising for them)._
+_Also, there are no pop ups or spyware here (I'm really not interested in anyone else's computer information flotsam, nor am I interested in doing someone else's advertising for them)._
 
 _In either case, as with everything else you download, **use at your own risk** - I am not responsible for you not taking the proper precautions or not making backups of files you decide to change BEFORE you change them._
 
