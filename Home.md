@@ -12,10 +12,11 @@ Current version is 0.2.1a
 ||Updated Tabs to add labels (temporary - code testing only)|
 ||Added imagery for installer, app window titlebar and shortcut icon|
 ||Rebuilt and pushed changes (version 0.2a - "a" is for Alpha, e.g dev testing)|
-|**2018.06.02 23:39**|Added display of selected directory and associated sub-folder|
+|**2018.06.02 23:39**|Added display of selected directory path and associated sub-folder|
 ||Updated [README](https://github.com/gcurrier/BattletechModder/blob/master/README.md)|
+||**2018.06.07 00:47**| Changed path display method Listener. Listener was activated upon view instantiation. It is now activated during the _controller_ instantiation instead. Also removed OnSelectionChanged methods from being called within the fxml - (was effectively firing the tab display methods twice upon selection).|
 
-_The current build (0.2.1a) is for preliminary GUI evaluation. It's just a template GUI - a preliminary design and is subject to change._
+_The current build (0.2.2a) is for preliminary GUI evaluation. It's just a template GUI - a preliminary design and is subject to change._
 
 ## Installation
 
@@ -35,7 +36,7 @@ java -jar BattletechModder.jar
 
 ### Otherwise, to install the .exe:
 
-[Click Here](https://www.dropbox.com/s/ax4bxpwkc5282ej/BattletechModder-0.2.1a.exe?dl=0) to download from DropBox
+[Click Here](https://www.dropbox.com/s/ax4bxpwkc5282ej/BattletechModder-0.2.2a.exe?dl=0) to download from DropBox
 
 _The application is not signed with a certificate, so you may have to allow your anti-virus to run it._
 
