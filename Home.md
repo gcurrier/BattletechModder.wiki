@@ -14,7 +14,7 @@ Current version is 0.2.1a
 ||Rebuilt and pushed changes (version 0.2a - "a" is for Alpha, e.g dev testing)|
 |**2018.06.02 23:39**|Added display of selected directory path and associated sub-folder|
 ||Updated [README](https://github.com/gcurrier/BattletechModder/blob/master/README.md)|
-||**2018.06.07 00:47**| Changed path display method Listener. Listener was activated upon view instantiation. It is now activated during the _controller_ instantiation instead. Also removed OnSelectionChanged methods from being called within the fxml - (was effectively firing the tab display methods twice upon selection).|
+|**2018.06.07 00:47**| Changed path display method Listener. Listener was activated upon view instantiation. It is now activated during the _controller_ instantiation instead. Also removed OnSelectionChanged methods from being called within the fxml - (was effectively firing the tab display methods twice upon selection).|
 
 _The current build (0.2.2a) is for preliminary GUI evaluation. It's just a template GUI - a preliminary design and is subject to change._
 
