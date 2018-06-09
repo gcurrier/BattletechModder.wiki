@@ -3,7 +3,7 @@
 # BattletechModder wiki
 
 ## Summary 
-Current version is 0.2.1a
+Current version is 0.3.0a
 
 ## Changelog
 |Commit Date|Details|
@@ -15,8 +15,10 @@ Current version is 0.2.1a
 |**2018.06.02 23:39**|Added display of selected directory path and associated sub-folder|
 ||Updated [README](https://github.com/gcurrier/BattletechModder/blob/master/README.md)|
 |**2018.06.07 00:47**| Changed path display method Listener. Listener was activated upon view instantiation. It is now activated during the _controller_ instantiation instead. Also removed OnSelectionChanged methods from being called within the fxml - (was effectively firing the tab display methods twice upon selection).|
+|**2018.06.09 10:00**|Added code for instantiation of TreeView in tab display|
+||Added ability for application to read and parse all files associated with selected tab|
 
-_The current build (0.2.2a) is for preliminary GUI evaluation. It's just a template GUI - a preliminary design and is subject to change._
+_The current build (0.3.0a) is a feature update for Initializing the components of the selcted tab's display. It is also a prototype GUI evaluation for the design and is subject to change._
 
 ## Installation
 
