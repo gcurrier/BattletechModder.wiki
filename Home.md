@@ -3,7 +3,7 @@
 # BattletechModder wiki
 
 ## Summary 
-Current version is 0.3.0a
+Current version is 0.3.1a
 
 ## Changelog
 |Commit Date|Details|
@@ -38,7 +38,7 @@ java -jar BattletechModder.jar
 
 ### Otherwise, to install the .exe:
 
-[Click Here](https://www.dropbox.com/s/ejzhqo52lg5unrc/BattletechModder-0.3.0a.exe?dl=0) to download from DropBox
+[Click Here](https://www.dropbox.com/s/2t3pbg2w2xh8g5a/BattletechModder-0.3.1a.exe?dl=0) to download from DropBox
 
 _The application is not signed with a certificate, so you may have to allow your anti-virus to run it._
 
