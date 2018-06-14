@@ -19,7 +19,7 @@ Current version is 0.3.2a
 ||Added ability for application to read and parse all files associated with selected tab|
 |**2018.06.14 21:11:00**| Fixed build.xml (wasn't including external libraries)|
 
-_The current build (0.3.0a) is a feature update for Initializing the components of the selcted tab's display. It is also a prototype GUI evaluation for the design and is subject to change._
+_The current build (0.3.2a) is a feature update for Initializing the components of the selected tab's display. It is also a prototype GUI evaluation for the design and is subject to change. This version includes instantiation of the tree views for weapons and heatsinks._
 
 ## Installation
 
