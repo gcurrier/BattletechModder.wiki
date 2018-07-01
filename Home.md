@@ -3,7 +3,7 @@
 # BattletechModder wiki
 
 ## Summary 
-Current version is 0.3.2a
+Current version is 0.3.3a
 
 ## Changelog
 |Commit Date|Details|
@@ -18,6 +18,8 @@ Current version is 0.3.2a
 |**2018.06.09 10:00**|Added code for instantiation of TreeView in tab display|
 ||Added ability for application to read and parse all files associated with selected tab|
 |**2018.06.14 21:11:00**| Fixed build.xml (wasn't including external libraries)|
+|**2018.07.01 22:33:00**| Updated Table data displays |
+||
 
 _The current build (0.3.2a) is a feature update for Initializing the components of the selected tab's display. It is also a prototype GUI evaluation for the design and is subject to change. This version includes instantiation of the tree views for weapons and heatsinks._
 
@@ -39,7 +41,7 @@ java -jar BattletechModder.jar
 
 ### Otherwise, to install the .exe:
 
-[Click Here](https://www.dropbox.com/s/v18cjp8wkvcfqkf/BattletechModder-0.3.2a.exe?dl=0) to download from DropBox
+[Click Here](https://www.dropbox.com/s/wuiuar73wzri42x/BattletechModder-0.3.3a.exe?dl=0) to download from DropBox
 
 _The application is not signed with a certificate, so you may have to allow your anti-virus to run it._
 
