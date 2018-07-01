@@ -21,11 +21,11 @@ Current version is 0.3.3a
 |**2018.07.01 22:33:00**| Updated Table data displays |
 ||
 
-_The current build (0.3.2a) is a feature update for Initializing the components of the selected tab's display. It is also a prototype GUI evaluation for the design and is subject to change. This version includes instantiation of the tree views for weapons and heatsinks._
+_The current build (0.3.3a) adds table data displays for purchasable items (weapons, heatsinks, upgrades with shops and mechs forthcoming)._
 
 ## Installation
 
-### For those of you feeling hands-on, the jar file is also included: 
+### For those of you feeling "hands-on", the .jar file is also included: 
  
 - [Click Here](https://github.com/gcurrier/BattletechModder/raw/dev/build/dist/BattletechModder.jar) _to download the "nightly" build with newest additions (generally the latest build after I get tired of working on it for the day)_.
 - [Click Here](https://github.com/gcurrier/BattletechModder/raw/dev/build/dist/BattletechModder.jar) _to download the last, most stable build for release and user testing/criticism (weekly, at the latest)_.
