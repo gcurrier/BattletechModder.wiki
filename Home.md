@@ -3,7 +3,7 @@
 # BattletechModder wiki
 
 ## Summary 
-Current version is 0.3.3a
+Current version is 0.3.4a
 
 ## Changelog
 |Commit Date|Details|
@@ -19,9 +19,10 @@ Current version is 0.3.3a
 ||Added ability for application to read and parse all files associated with selected tab|
 |**2018.06.14 21:11:00**| Fixed build.xml (wasn't including external libraries)|
 |**2018.07.01 22:33:00**| Updated Table data displays |
-||
+|**2018.07.12 22:40:00**| Added button click functionality in table display pane of each tab.|
+||Cleaned up old code and comments.|
 
-_The current build (0.3.3a) adds table data displays for purchasable items (weapons, heatsinks, upgrades with shops and mechs forthcoming)._
+_The current build (0.3.4a) adds edit and save button functionality. Clicking on the Edit button allows you to edit the "Details" field in the displayed table. Clicking the Save button will, in the future, make a copy of the original file and save it to a backup folder containing the data of the backup in the foldername, as well as save the newly edited data back into a file in the originating folder._
 
 ## Installation
 
@@ -41,7 +42,7 @@ java -jar BattletechModder.jar
 
 ### Otherwise, to install the .exe:
 
-[Click Here](https://www.dropbox.com/s/wuiuar73wzri42x/BattletechModder-0.3.3a.exe?dl=0) to download from DropBox
+[Click Here](https://www.dropbox.com/s/4xy28a3mdjlwahd/BattletechModder-0.3.4a.exe?dl=0) to download from DropBox
 
 _The application is not signed with a certificate, so you may have to allow your anti-virus to run it._
 
