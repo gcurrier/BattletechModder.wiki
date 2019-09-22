@@ -42,7 +42,7 @@ java -jar BattletechModder.jar
 
 ### Otherwise, to install the .exe:
 
-[Click Here](https://www.dropbox.com/s/4xy28a3mdjlwahd/BattletechModder-0.3.4a.exe?dl=0) to download from DropBox
+[Click Here](https://www.dropbox.com/s/i239nd86if0n4ih/BTEditor-0.3.7.exe?dl=0) to download from DropBox
 
 _The application is not signed with a certificate, so you may have to allow your anti-virus to run it._
 
